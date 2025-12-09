@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    /* max-width: 500px; */
+    /* margin: 40px auto; */
+    position: relative;
+    color: black;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    /* covers the whole viewport */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* background-image: url("https://www.crossroadfukuoka.jp/storage/tourism_attractions/11584/responsive_images/1kEsaGINuwRt5smEGMlXLhkn8SgPa3O67E09ZQXO__1581_1054.jpg");
+    background-repeat: no-repeat;
+    background-size: cover; */
+    /* background-color: #FDFBF2; */
+    background-color: #FDFDF5;
+    filter: blur(5px);
+    /* adjust blur amount */
+    z-index: -1;
+    /* put behind content */
+}
+
+h1{
+  font-family: "Merriweather";
+  text-align: center;
+  font-weight:normal;
+  font-size: 50px;
+  margin-top: 50px;
+  margin-bottom: 10px;
+}
+
+.sub-text{
+  text-align: center;
+  /* color: #4276e7cc; */
+  /* color: #4b8af0; */
+  color: #4E7293;
+  margin-bottom: 30px;
+}
+
+.translation-box{
+    position: relative;
+    /* background-color: #FBFCFE; */
+    background-color: #F1F4F9;
+    display: flex;
+    flex-direction: column;
+    width: 70vw;
+    height: 61.5vh;
+    justify-content: center;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+}
+
+.change-format{
+    display: flex;
+    background-color: #FFFFFF;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.language-change{
+    margin: 15px;
+    padding: 15px;
+    padding-left: 7px;
+    border-radius: 10px;
+    background-color: #F1F4F9;
+    color: #4E7293;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.source-lang {
+    background-color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: #52a4db;
+}
+
+.interchange-arrow{
+    padding: 9px;
+    margin-right: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.interchange-arrow:hover {
+    background-color: #FBFCFE;
+    transform: scale(1.1);
+}
+
+.content-translation{
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+    flex: 1;
+    overflow: hidden;
+    /* width: 100%; */
+    
+}
+
+.english-box{
+    background-color: #FFFFFF;
+    /* background-color: red; */
+    margin-top: 5px;
+    width: 100%;
+    padding: 20px;
+    color: #4E7293;
+    font-size: 12px;
+    font-weight: bold;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    /* overflow: hidden; */
+}
+
+.japanese-box{
+    /* background-color: #FFFFFF; */
+    /* background-color: blue; */
+    margin-top: 5px;
+    width: 100%;
+    padding: 20px;
+    color: #52a4db;
+    font-size: 12px;
+    font-weight: bold;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-btn{
+    position: absolute;
+    padding: 15px;
+    border-radius: 50%;
+    font-weight: bold;
+    background-color: #4998E5;
+    border: none;
+    color: #FFFFFF;
+    left: 47.5%;
+    bottom: 30%;
+    cursor: pointer;
+    /* Shadow */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+    
+.main-btn:hover {
+    transform: translateY(-2px);
+}
+
+.main-btn:active{
+    transform: translateY(0px);
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);
+}
+
+textarea {
+    width: 100%;
+    height: 90%;
+    margin-top: 10px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 6px;
+    resize: none;
+    font-size: 16px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+#output {
+    width: 100%;
+    max-height: 90%;
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    flex: 1;
+    overflow-y: auto;
+    color: grey;
+    font-weight: 100;
+    /* background-color: #F1F4F9; */
+}
